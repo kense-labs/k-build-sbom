@@ -1,0 +1,8 @@
+{
+  "scope": "软件物料清单（SBOM）汇总器，校验根包名与直接/传递组件数量以及版本固定性，生成 SPDX 格式摘要条目。",
+  "domain": "直接组件数、传递组件数、未固定版本数与根包名共 32 组 SBOM 生成验证。",
+  "mutant": [
+    "    if unpinned_count > 0 {",
+    "    if unpinned_count > 2 {"
+  ]
+}
