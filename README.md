@@ -1,6 +1,6 @@
 # k-build-sbom
 
-K0897 · 软件物料清单 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0897 · 软件物料清单 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 软件物料清单（SBOM）汇总器，校验根包名与直接/传递组件数量以及版本固定性，生成 SPDX 格式摘要条目。
 
@@ -11,7 +11,7 @@ K0897 · 软件物料清单 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import build_sbom;`：
 
 ```sh
-k add kense-labs/k-build-sbom --version "^0.1.0"
+k add kense-labs/k-build-sbom --version "^0.1.1"
 k lock
 k audit
 ```
