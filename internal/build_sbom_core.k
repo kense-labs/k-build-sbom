@@ -1,4 +1,4 @@
-namespace core;
+namespace build_sbom_core;
 
 import std;
 

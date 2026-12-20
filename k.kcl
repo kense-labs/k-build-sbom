@@ -1,6 +1,6 @@
 package {
     name = "build_sbom"
-    version = "0.1.0"
+    version = "0.1.1"
     license = "MIT"
     edition = "2026"
     description = "K0897 K 软件物料清单 (开发与运维 / 构建与包管理)"

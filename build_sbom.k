@@ -1,7 +1,7 @@
 namespace build_sbom;
 
 import std;
-import .internal.core;
+import .internal.build_sbom_core;
 
 struct SbomInventory {
     ok:               bool     = false,
@@ -30,7 +30,7 @@ fn emit_inventory(root_pkg: const u8[:], direct: i64, transitive: i64, unpinned_
     var out = SbomInventory {
         ok:               true,
         rc:               0,
-        total_components: core::total_components(direct, transitive),
+        total_components: build_sbom_core::total_components(direct, transitive),
         ..
     };
     out.spdx_header = buf[..];
