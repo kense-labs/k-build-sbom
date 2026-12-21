@@ -10,14 +10,14 @@ struct SbomInventory {
     spdx_header:      u8[..63] = "",
 }
 
-fn sbom_diagnostic(rc: i64) -> const u8[:] {
+inline fn sbom_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_sbom_counts_or_root"; }
     if rc == 2 { return "unpinned_component_version"; }
     return "unknown_error";
 }
 
-fn emit_inventory(root_pkg: const u8[:], direct: i64, transitive: i64, unpinned_count: i64) -> SbomInventory {
+inline fn emit_inventory(root_pkg: const u8[:], direct: i64, transitive: i64, unpinned_count: i64) -> SbomInventory {
     if root_pkg.len == 0 || root_pkg.len > 32 || direct < 0 || transitive < 0 || unpinned_count < 0 {
         return SbomInventory { ok: false, rc: 1, .. };
     }
